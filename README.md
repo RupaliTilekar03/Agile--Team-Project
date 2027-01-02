@@ -24,8 +24,6 @@ Web Application
 - PHP
 - MySQL
 
- ## Features
- -
 
 
  
