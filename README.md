@@ -25,7 +25,17 @@ Web Application
 - MySQL
 
  ## Features
+ - User Login
+ - Dashboard
+ - Data Management
+
+  ## Branching Strategy
+  - main:Contains stable project code.
+  - feature-login:Used for login feature development.
+  - feature-dashboard:Used for dashboard development.
+  - feature-api:Used for API development.
+
+  ## Project Status
+    Initial project setup completed.
  -
-
-
  
